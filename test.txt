@@ -1,0 +1,8 @@
+Inventory Management System
+1. Add Product
+2. View Inventory
+3. Search Product
+4. Update Stock
+5. Delete Product
+6. Save & Exit
+Enter your choice: 
